@@ -35,3 +35,13 @@ Once activated, python and pip refer to .venv. Leave it with:
 ```bash
 deactivate
 ```
+## Adding Packages to a Project
+
+```bash
+uv add <package-name>
+```
+## Install Packages as Tools
+
+```bash
+uv tool install mlx-ml
+```
